@@ -1,0 +1,14 @@
+Idea: PantryPal AI 
+The Problem: The average household throws away hundreds of dollars in spoiled food every year. People forget what’s in their fridge, overbuy groceries, and miss expiration dates. 
+The Solution: SmartCart AI is a mobile app that uses predictive analytics to track your grocery habits and reduce food waste. Users scan receipts or link grocery accounts, and SmartCart predicts: When food is likely to expire What items you’ll realistically consume What not to buy next time It sends reminders like: “You have chicken expiring tomorrow—here are 3 recipes.” 
+The Data Science: Time-series forecasting for food consumption Classification models for spoilage risk Recommendation systems for recipes 
+Why It Wins: Saves money, reduces waste, and helps sustainability—without requiring smart fridges or expensive hardware.
+
+App architecture:
+I want the following features:
+1. I want database table of ingredients, with quantity and use by date.
+2. I want to be able to populate the table in 2 ways:
+	a. Taking a picture and using a free huggingface model API to scan what is in the picture and add
+	b. Manually, just typing it in, in a user friendly UI
+3. I want to be able to generate recipes based on what I have in the database. The recipes will be generatged again, using a free huggingface model through theur API
+4. I want to be able to quickly delete and edit quantities of inrediants in the database
